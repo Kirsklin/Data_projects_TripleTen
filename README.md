@@ -3,7 +3,7 @@ Projects I worked on while attending the Data Analysis TripleTen Bootcamp.
 
 
 | Project number | Title | Description |
-| :-----------: | ----------- |----------- |
+| :-----------: | ------------- |----------- |
 | 1 | [Manhattan Vacation Rental Market Analysis](https://github.com/Kirsklin/Data_projects_TripleTen/tree/main/Manhattan%20Vacation%20Rental%20Market%20Analysis#readme) | The project task was to analyze the Manhattan vacation rental market using Airbnb listing data to identify trends and provide investment recommendations. |
 | 2 | Exploring Startup Trends using SQL | The project focused on identifying investment trends, evaluating startup performance, and supporting strategic investment recommendations through data analysis.|
 | 3 | Customer Behavior Analysis | The project task was to analyze user activity data to understand customer behavior throughout the purchasing journey better. |
