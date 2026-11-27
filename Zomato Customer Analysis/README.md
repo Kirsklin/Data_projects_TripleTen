@@ -17,7 +17,7 @@ The main goal of this analysis is to identify different types of Zomato customer
 | 4 | Zomato Customer Analysis Report | A PDF containing my final report.|
 | 5| README.md | The current page.|
 
-#DATA
+# DATA
 
 * PowerBI Dashboard can be found [HERE](https://app.powerbi.com/groups/me/reports/3833567b-50a4-437f-b22f-af92377c212e?ctid=1e4d5237-395e-4e36-8a5e-8b90b808cae9&pbi_source=linkShare)
 
@@ -50,7 +50,7 @@ The main goal of this analysis is to identify different types of Zomato customer
 
 # Data
 
-## Users Dataset 
+  ## Users Dataset 
 
 The Users dataset contains information about Zomato customers, including: 
 * User ID 
@@ -66,7 +66,7 @@ The Users dataset contains information about Zomato customers, including:
 
 
 
-## Orders Dataset 
+  ## Orders Dataset 
 The Orders dataset contains customer purchasing information, including: 
 * Order date 
 * Sales quantity 
