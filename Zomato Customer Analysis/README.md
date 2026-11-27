@@ -50,31 +50,31 @@ The main goal of this analysis is to identify different types of Zomato customer
 
 # Data
 
-> ## Users Dataset 
->
-> The Users dataset contains information about Zomato customers, including: 
-> * User ID 
-> * Name 
-> * Email 
-> * Age 
-> * Gender 
-> * Marital status 
-> * Occupation 
-> * Monthly income 
-> * Educational qualifications 
-> * Family size 
+ ### Users Dataset 
+
+ The Users dataset contains information about Zomato customers, including: 
+ * User ID 
+ * Name 
+ * Email 
+ * Age 
+ * Gender 
+ * Marital status 
+ * Occupation 
+ * Monthly income 
+ * Educational qualifications 
+ * Family size 
 
 
 
-> ## Orders Dataset
-> 
-> The Orders dataset contains customer purchasing information, including: 
-> * Order date 
-> * Sales quantity 
-> * Sales amount 
-> * Currency 
-> * User ID 
-> * Restaurant ID
+ ### Orders Dataset
+ 
+ The Orders dataset contains customer purchasing information, including: 
+ * Order date 
+ * Sales quantity 
+ * Sales amount 
+ * Currency 
+ * User ID 
+ * Restaurant ID
 
 
 
